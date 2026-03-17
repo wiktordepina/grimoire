@@ -1,0 +1,15 @@
+# .gitleaks.toml — additional gitleaks rules for grimoire
+# The default ruleset already covers most secrets (API keys, tokens, private keys).
+# This file extends it with patterns specific to this repo's risk profile.
+
+title = "grimoire gitleaks config"
+
+[extend]
+# Inherit the default gitleaks ruleset
+useDefault = true
+
+[[rules]]
+id = "generic-personal-token"
+description = "Generic personal access token pattern"
+regex = '''(?i)(personal[_\-]?(access[_\-]?)?token)[\s:='"]+[a-zA-Z0-9_\-]{20,}'''
+tags = ["secret", "token"]
