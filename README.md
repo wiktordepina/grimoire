@@ -10,23 +10,26 @@ A collection of documents, code snippets, and gists — hosted with
 
 ## Development
 
+### Local site preview
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+mkdocs serve  # http://127.0.0.1:8000
+```
+
+### Pre-commit hooks
+
 This repo uses [pre-commit](https://pre-commit.com/) hooks to prevent accidentally
 committing sensitive information (secrets, API keys, PII) to a public repository.
 
-**Install prerequisites:**
-
 ```bash
 pip install pre-commit
-# or: brew install pre-commit
-```
-
-**Install the hooks (once, after cloning):**
-
-```bash
 pre-commit install
 ```
 
-Hooks will now run automatically on every `git commit`. To scan the entire repo manually:
+Hooks run automatically on every `git commit`. To scan the entire repo manually:
 
 ```bash
 pre-commit run --all-files
@@ -34,5 +37,5 @@ pre-commit run --all-files
 
 ## Links
 
-- **Site:** *coming soon*
+- **Site:** [wiktordepina.github.io/grimoire](https://wiktordepina.github.io/grimoire/)
 - **Repo:** [github.com/wiktordepina/grimoire](https://github.com/wiktordepina/grimoire)

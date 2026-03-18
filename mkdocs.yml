@@ -1,0 +1,63 @@
+site_name: Grimoire
+site_url: https://wiktordepina.github.io/grimoire/
+site_description: A collection of documents, code snippets, and gists.
+repo_url: https://github.com/wiktordepina/grimoire
+repo_name: wiktordepina/grimoire
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+  icon:
+    repo: fontawesome/brands/github
+
+markdown_extensions:
+  - tables
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.mark
+  - attr_list
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Mechina:
+      - The Saga: Mechina/as-embers-turn-to-dust-the-mechina-saga.md
+      - Albums:
+          - Conqueror (2011): Mechina/albums/conqueror-2011.md
+          - Empyrean (2013): Mechina/albums/empyrean-2013.md
+          - Xenon (2014): Mechina/albums/xenon-2014.md
+          - Acheron (2015): Mechina/albums/acheron-2015.md
+          - The World We Lost (2015): Mechina/albums/the-world-we-lost-2015.md
+          - Progenitor (2016): Mechina/albums/progenitor-2016.md
+          - As Embers Turn to Dust (2017): Mechina/albums/as-embers-turn-to-dust-2017.md
+          - Telesterion (2019): Mechina/albums/telesterion-2019.md
+          - Siege (2021): Mechina/albums/siege-2021.md
+          - Venator (2022): Mechina/albums/venator-2022.md
+          - Cenotaph (2023): Mechina/albums/cenotaph-2023.md
+          - Bellum Interruptum (2025): Mechina/albums/bellum-interruptum-2025.md
+
+plugins:
+  - search
