@@ -37,5 +37,5 @@ pre-commit run --all-files
 
 ## Links
 
-- **Site:** [wiktordepina.github.io/grimoire](https://wiktordepina.github.io/grimoire/)
+- **Site:** [grimoire.matagoth.com](https://grimoire.matagoth.com)
 - **Repo:** [github.com/wiktordepina/grimoire](https://github.com/wiktordepina/grimoire)

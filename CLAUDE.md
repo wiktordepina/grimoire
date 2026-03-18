@@ -6,7 +6,7 @@ Public repository for documents, code snippets, and gists. No sensitive or perso
 
 - **Static site generator:** MkDocs
 - **Hosting:** GitHub Pages
-- **Custom domain:** TBD (planned)
+- **Custom domain:** grimoire.matagoth.com
 
 ## Structure
 
